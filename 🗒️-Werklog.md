@@ -1,1 +1,22 @@
-#
+# 📅 05-02-2023 | Invullen gegevens
+
+Vandaag heb ik mijn gegevens ingevuld in de database [whois.fdnd.nl](https://whois.fdnd.nl) van de opleiding. Dit heb ik gedaan door middel van de uitleg en de powerpoint. Mijn ID is ```18```!
+
+![image](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/3186fe80-b7e3-4927-a4d0-4922e29926e7)
+
+
+# 📅 06-02-2023 | NodeJS, Visitekaartje importeren
+
+Vandaag heb ik mijn code omgezet volgens de instructie. De ```head``` en ```foot``` staan nu apart van de ```index```.
+
+Ik heb lang lopen stoeien om het path van de CSS goeed te krijgen, ik kreeg deze error:
+
+![image](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/31c4e812-ea74-4a20-80b7-826644a9b4e4)
+
+Uiteindelijk door veel verschillende paths te proberen is het gelukt!
+
+# 📅 07-02-2023 |
+
+
+
+
