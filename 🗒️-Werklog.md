@@ -27,6 +27,14 @@ Ik wil graag 2 kanten van het kaartje, die met een hover of met een knopje omdra
 
 ![Untitled_Artwork 2](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/186b9b79-a773-4e43-8869-374626983c2f)
 
+# 📅 07-02-2023 | Bouwen V1 & V2
 
+Vandaag heb ik het visitekaartje gebouwd, eerst een versie 1, die zag er zo uit:
 
+![chrome_hR8sShPhY2](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/640f9b7a-7d00-423d-8f86-1093162c4dbd)
 
+Echter kreeg ik me daarna toch een geweldig idee, dat ik de hele avond door heb gecode. Ik wilde namelijk de foto op de voorste card, veranderen door een video. Dit is gelukt!
+
+Volgende issue die ik moet tackelen is dat de card op iPad en mobiel op gedraaid moet kunnen worden.
+
+# 📅 08-02-2023 | Responsiveness
