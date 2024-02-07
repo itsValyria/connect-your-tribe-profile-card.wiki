@@ -15,7 +15,12 @@ Ik heb lang lopen stoeien om het path van de CSS goeed te krijgen, ik kreeg deze
 
 Uiteindelijk door veel verschillende paths te proberen is het gelukt!
 
-# 📅 07-02-2023 |
+# 📅 07-02-2023 | Schets nieuw visitekaartje
+
+Vandaag heb ik een ontwerp gemaakt voor het nieuwe visitekaartje wat ik wil bouwen!
+
+![Untitled_Artwork](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/0baf51bb-c48c-4646-b42b-02bee3a89317)
+
 
 
 
