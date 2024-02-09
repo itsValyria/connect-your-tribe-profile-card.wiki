@@ -12,6 +12,8 @@ Ik had alles gechecked, paths, de video comprimeren, nog meer paths, een type to
 
 Toen werd ik onderbroken door Cyclic, ik had te veel gepushed dus ik was door mijn free trial heen. 
 
+![MicrosoftTeams-image](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/17047d82-df1d-43b5-abe3-d43efb79700e)
+
 Uiteindelijk heb ik de site live kunnen zetten met behulp van de VPS van een vriend. Hier werkte de video inderdaad wel met een link! Het is niet de meest nette oplossing, maar het heeft gewerkt en daar ben ik trots op.
 
 ```html
