@@ -35,6 +35,8 @@ Vandaag heb ik het visitekaartje gebouwd, eerst een versie 1, die zag er zo uit:
 
 Echter kreeg ik me daarna toch een geweldig idee, dat ik de hele avond door heb gecode. Ik wilde namelijk de foto op de voorste card, veranderen door een video. Dit is gelukt!
 
+![Feb-09-2024 09-33-40](https://github.com/itsValyria/connect-your-tribe-profile-card/assets/76444716/8dc09135-dc74-4ed6-8c3f-d61b11c0f699)
+
 Volgende issue die ik moet tackelen is dat de card op iPad en mobiel op gedraaid moet kunnen worden.
 
 # 📅 08-02-2023 | Responsiveness
