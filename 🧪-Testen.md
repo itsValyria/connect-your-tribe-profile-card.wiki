@@ -1,4 +1,4 @@
-# 📅 8-02-2023 | Cyclic
+# 📅 08-02-2023 | Cyclic
 
 De website ging goed, alles werkte behalve dat de video niet in laadde. Ik heb lang getroubleshoot in de discord van FDND en met vrienden.
 
